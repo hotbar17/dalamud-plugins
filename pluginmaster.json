@@ -22,7 +22,7 @@
     "AcceptsFeedback": false,
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.1/Cadence.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.1/Cadence.zip",
-    "DownloadCount": 4,
+    "DownloadCount": 6,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798501687
@@ -46,7 +46,7 @@
     "Changelog": "Initial release.",
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/dialect-v1.0.0/Dialect.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/dialect-v1.0.0/Dialect.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 4,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798420061
@@ -74,7 +74,7 @@
     "AcceptsFeedback": false,
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/margin-v1.0.0/Margin.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/margin-v1.0.0/Margin.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 4,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798420071
@@ -103,7 +103,7 @@
     "AcceptsFeedback": false,
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/recut-v1.0.0/Recut.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/recut-v1.0.0/Recut.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 4,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798420083
@@ -130,7 +130,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/stow-v1.0.0/Stow.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/stow-v1.0.0/Stow.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 4,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798420091
@@ -156,7 +156,7 @@
     "AcceptsFeedback": true,
     "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/variance-v1.0.0/Variance.zip",
     "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/variance-v1.0.0/Variance.zip",
-    "DownloadCount": 3,
+    "DownloadCount": 4,
     "IsTestingExclusive": false,
     "IsHide": false,
     "LastUpdate": 1798420099
