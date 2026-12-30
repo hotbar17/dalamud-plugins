@@ -3,7 +3,7 @@
     "Author": "Hotbar17",
     "Name": "Cadence",
     "InternalName": "Cadence",
-    "AssemblyVersion": "1.0.1.0",
+    "AssemblyVersion": "1.0.2.0",
     "Description": "Open /cadence to plan routes and restock supplies. Select Run fleet to collect reports, repair parts and redeploy submarines.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/hotbar17/dalamud-plugins",
@@ -18,14 +18,14 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "Manage your Free Company's submarines.",
-    "Changelog": "- Fixed a timeout when opening a retainer’s inventory after ventures.\n- Fixed an issue where selling salvage could stop partway through a batch if the item menu closed.",
+    "Changelog": "- Fixed a timeout that could stop Run fleet or Watch returns if a repair prompt didn’t appear.",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.1/Cadence.zip",
-    "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.1/Cadence.zip",
+    "DownloadLinkInstall": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.2/Cadence.zip",
+    "DownloadLinkUpdate": "https://github.com/hotbar17/dalamud-plugins/releases/download/cadence-v1.0.2/Cadence.zip",
     "DownloadCount": 9,
     "IsTestingExclusive": false,
     "IsHide": false,
-    "LastUpdate": 1798501687
+    "LastUpdate": 1798667775
   },
   {
     "Author": "Hotbar17",
